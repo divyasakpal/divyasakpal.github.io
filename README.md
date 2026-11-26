@@ -5,7 +5,6 @@
 
 📍 Mumbai, India  
 📧 [Email Me](mailto:divyasakpal14@gmail.com)  
-📞 +91-9145194393  
 🔗 [LinkedIn](https://www.linkedin.com/in/divya-sakpal-94389956/)
 
 ---
